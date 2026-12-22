@@ -1,77 +1,13 @@
 {
   "actor": [
     {
-      "answer": "변우석",
+      "answer": "전배수",
       "alt": [],
-      "img": "https://image.tmdb.org/t/p/w500/iACGQCFJZUMsy4ywEzNiPokXFB9.jpg",
+      "img": "https://image.tmdb.org/t/p/w500/7EhOO3xFN5FvEJwl0b0Eudab5bI.jpg",
       "prompt": "이 배우의 이름은?",
       "difficulty": "easy",
       "info": [
-        "20세기 소녀 (2022) — Poong Woon-ho 역"
-      ]
-    },
-    {
-      "answer": "김우빈",
-      "alt": [],
-      "img": "https://image.tmdb.org/t/p/w500/AjMMxxWbTNdafyWuY41xAHFPVou.jpg",
-      "prompt": "이 배우의 이름은?",
-      "difficulty": "easy",
-      "info": [
-        "외계+인 2부 (2024) — Guard / Thunder 역",
-        "외계+인 1부 (2022) — Guard / Thunder 역"
-      ]
-    },
-    {
-      "answer": "이준혁",
-      "alt": [],
-      "img": "https://image.tmdb.org/t/p/w500/hf3Yt9m9SE8I8uaoefDaYdBxwqh.jpg",
-      "prompt": "이 배우의 이름은?",
-      "difficulty": "easy",
-      "info": [
-        "범죄도시 3 (2023) — Joo Seong-cheol 역"
-      ]
-    },
-    {
-      "answer": "황정민",
-      "alt": [],
-      "img": "https://image.tmdb.org/t/p/w500/hKF1uh0iEfuZlBE79CXPw415qyn.jpg",
-      "prompt": "이 배우의 이름은?",
-      "difficulty": "easy",
-      "info": [
-        "곡성 (2016) — Il-gwang 역",
-        "호프 (2026) — Go Bum-seok 역",
-        "달콤한 인생 (2005) — Mr. Baek 역"
-      ]
-    },
-    {
-      "answer": "한효주",
-      "alt": [],
-      "img": "https://image.tmdb.org/t/p/w500/4E7NuJsR7AnMYAefFSHkj4cftdf.jpg",
-      "prompt": "이 배우의 이름은?",
-      "difficulty": "easy",
-      "info": [
-        "20세기 소녀 (2022) — Adult Na Bo-ra 역"
-      ]
-    },
-    {
-      "answer": "김현주",
-      "alt": [],
-      "img": "https://image.tmdb.org/t/p/w500/AeYZSlVauG1BMJdzfyaw3u5jcyA.jpg",
-      "prompt": "이 배우의 이름은?",
-      "difficulty": "easy",
-      "info": [
-        "정이 (2023) — Jung-yi 역"
-      ]
-    },
-    {
-      "answer": "박희순",
-      "alt": [],
-      "img": "https://image.tmdb.org/t/p/w500/s2SSzvlsSfCPP5EXhCoWUr8970F.jpg",
-      "prompt": "이 배우의 이름은?",
-      "difficulty": "easy",
-      "info": [
-        "어쩔수가없다 (2025) — Choi Seon-chul 역",
-        "마녀 (2018) — Choi 역"
+        "#살아있다 (2020) — Masked Man 역"
       ]
     },
     {
@@ -85,58 +21,91 @@
       ]
     },
     {
-      "answer": "구교환",
+      "answer": "박소담",
       "alt": [],
-      "img": "https://image.tmdb.org/t/p/w500/aFwCpSKPGFqoiTStY6ljXnD5CwH.jpg",
+      "img": "https://image.tmdb.org/t/p/w500/fGVOikpvivopeATDy6ZzLdKYXDu.jpg",
       "prompt": "이 배우의 이름은?",
-      "difficulty": "normal",
+      "difficulty": "easy",
       "info": [
-        "반도 (2020) — Captain Seo 역",
-        "군체 (2026) — Seo Young-cheol 역",
-        "김씨 표류기 (2009) — Public Service Employee 1 역",
-        "킹덤: 아신전 (2021) — Aidagan 역"
+        "기생충 (2019) — Ki-jung 역"
       ]
     },
     {
-      "answer": "조진웅",
+      "answer": "김선영",
       "alt": [],
-      "img": "https://image.tmdb.org/t/p/w500/r3o7eKsqVCQu0ppIY88d16VLCsj.jpg",
+      "img": "https://image.tmdb.org/t/p/w500/9aFsdy8tAZkoP33qG8CH6y3lafP.jpg",
       "prompt": "이 배우의 이름은?",
-      "difficulty": "normal",
+      "difficulty": "easy",
       "info": [
-        "아가씨 (2016) — Uncle Kouzuki 역"
+        "파묘 (2024) — Oh Gwang-sim 역"
       ]
     },
     {
-      "answer": "김의성",
+      "answer": "이병헌",
       "alt": [],
-      "img": "https://image.tmdb.org/t/p/w500/y7T2LJyorTK2NDk10yeTINWKrWR.jpg",
+      "img": "https://image.tmdb.org/t/p/w500/5p5LDbZtnKhXDZL5227ExukbnRo.jpg",
       "prompt": "이 배우의 이름은?",
-      "difficulty": "normal",
+      "difficulty": "easy",
       "info": [
-        "부산행 (2016) — Yong-suk 역",
-        "외계+인 2부 (2024) — Jajang / Doctor 역",
-        "외계+인 1부 (2022) — Jajang / Doctor 역"
+        "악마를 보았다 (2010) — Kim Soo-hyeon 역",
+        "어쩔수가없다 (2025) — Man-su 역",
+        "달콤한 인생 (2005) — Sun-woo 역",
+        "공동경비구역 JSA (2000) — Sgt. Lee Soo-hyuk 역",
+        "좋은 놈, 나쁜 놈, 이상한 놈 (2008) — Park Chang-yi 역"
       ]
     },
     {
-      "answer": "권해효",
+      "answer": "김유정",
       "alt": [],
-      "img": "https://image.tmdb.org/t/p/w500/3sCMSQVdY2mqYYq3jj4u9JWRoTt.jpg",
+      "img": "https://image.tmdb.org/t/p/w500/9MoDiFTclTYZcTRWjgAXzI1UL0z.jpg",
       "prompt": "이 배우의 이름은?",
-      "difficulty": "normal",
+      "difficulty": "easy",
       "info": [
-        "반도 (2020) — Kim Noh-in 역"
+        "추격자 (2008) — Eun-ji 역",
+        "20세기 소녀 (2022) — Na Bo-ra 역"
       ]
     },
     {
-      "answer": "이선균",
+      "answer": "차승원",
       "alt": [],
-      "img": "https://image.tmdb.org/t/p/w500/nHFBbSFohzOUOvMxPVwe3Es2nJw.jpg",
+      "img": "https://image.tmdb.org/t/p/w500/zT9SINDaQylXoRTWMb9OdBjLjLt.jpg",
+      "prompt": "이 배우의 이름은?",
+      "difficulty": "easy",
+      "info": [
+        "어쩔수가없다 (2025) — Ko Si-jo 역"
+      ]
+    },
+    {
+      "answer": "수지",
+      "alt": [],
+      "img": "https://image.tmdb.org/t/p/w500/xdmQeM0UuwVGyZucc3eLhynlb7b.jpg",
+      "prompt": "이 배우의 이름은?",
+      "difficulty": "easy",
+      "info": [
+        "백두산 (2019) — Seo Ji-young 역"
+      ]
+    },
+    {
+      "answer": "박미현",
+      "alt": [],
+      "img": "https://image.tmdb.org/t/p/w500/cykvf76gDVlIhxFKO9xX7VY1HxW.jpg",
       "prompt": "이 배우의 이름은?",
       "difficulty": "normal",
       "info": [
-        "기생충 (2019) — Park Dong-ik 역"
+        "장화, 홍련 (2003) — Birth Mother 역",
+        "대홍수 (2025) — Mother-in-Law 역"
+      ]
+    },
+    {
+      "answer": "전지현",
+      "alt": [],
+      "img": "https://image.tmdb.org/t/p/w500/qejOQBdIzN18e69yRcsiD0JQi4c.jpg",
+      "prompt": "이 배우의 이름은?",
+      "difficulty": "normal",
+      "info": [
+        "군체 (2026) — Kwon Se-jeong 역",
+        "엽기적인 그녀 (2001) — The Girl 역",
+        "킹덤: 아신전 (2021) — Ashin 역"
       ]
     },
     {
@@ -150,6 +119,20 @@
       ]
     },
     {
+      "answer": "김해숙",
+      "alt": [],
+      "img": "https://image.tmdb.org/t/p/w500/dt5bmKeG7qbvDwHrxFZFxiGc9fZ.jpg",
+      "prompt": "이 배우의 이름은?",
+      "difficulty": "normal",
+      "info": [
+        "아가씨 (2016) — Ms. Sasaki 역",
+        "어쩔수가없다 (2025) — Ok Sang-yeo 역",
+        "박쥐 (2009) — Lady Ra 역",
+        "소원 (2013) — Psychiatrist Jung-sook 역",
+        "터널 (2016) — Minister 역"
+      ]
+    },
+    {
       "answer": "정우성",
       "alt": [],
       "img": "https://image.tmdb.org/t/p/w500/tI0ANQSwcOBfQUeHgfcwn7VmHRO.jpg",
@@ -160,89 +143,92 @@
       ]
     },
     {
-      "answer": "김성령",
+      "answer": "조한철",
       "alt": [],
-      "img": "https://image.tmdb.org/t/p/w500/sPB8ySlzfJWNedISwugRWEBABIY.jpg",
+      "img": "https://image.tmdb.org/t/p/w500/58DGEXFyWfaFdqL7yKKW0VdEg3R.jpg",
       "prompt": "이 배우의 이름은?",
       "difficulty": "normal",
       "info": [
-        "콜 (2020) — Eun-ae 역"
+        "신과함께-인과 연 (2018) — Prosecutor 역"
       ]
     },
     {
-      "answer": "이승신",
+      "answer": "최민식",
       "alt": [],
-      "img": "https://image.tmdb.org/t/p/w500/w9d73Yl1LFPyKAnLyd1gGCD3SYM.jpg",
+      "img": "https://image.tmdb.org/t/p/w500/sd7gIA6nEkq6zumkDCfxSE0YSSV.jpg",
       "prompt": "이 배우의 이름은?",
-      "difficulty": "hard",
+      "difficulty": "normal",
       "info": [
-        "올드보이 (2003) — Yoo Hyung-ja 역",
-        "친절한 금자씨 (2005) — Park Yi-jeong 역"
+        "올드보이 (2003) — Oh Dae-su 역",
+        "악마를 보았다 (2010) — Kyung-chul 역",
+        "친절한 금자씨 (2005) — Mr. Baek 역",
+        "파묘 (2024) — Kim Sang-duk 역"
       ]
     },
     {
-      "answer": "이상엽",
+      "answer": "조진웅",
       "alt": [],
-      "img": "https://image.tmdb.org/t/p/w500/cLjZGSFDNoPexMj5R1oSSSkgClt.jpg",
+      "img": "https://image.tmdb.org/t/p/w500/r3o7eKsqVCQu0ppIY88d16VLCsj.jpg",
       "prompt": "이 배우의 이름은?",
-      "difficulty": "hard",
+      "difficulty": "normal",
       "info": [
-        "감기 (2013) — Byoung-Woo 역"
+        "아가씨 (2016) — Uncle Kouzuki 역"
       ]
     },
     {
-      "answer": "신하균",
+      "answer": "이레",
       "alt": [],
-      "img": "https://image.tmdb.org/t/p/w500/4UF7bfqwWUt8gZPH8t7fWuoGQVX.jpg",
+      "img": "https://image.tmdb.org/t/p/w500/5KU4nUOdQxgcvRoOEOQtAaRFbTY.jpg",
       "prompt": "이 배우의 이름은?",
       "difficulty": "hard",
       "info": [
-        "복수는 나의 것 (2002) — Ryu 역",
-        "박쥐 (2009) — Kang-woo 역",
-        "공동경비구역 JSA (2000) — Pvt. Jeong Woo-jin 역",
-        "악녀 (2017) — Joong-sang 역"
+        "반도 (2020) — Joon-yi 역",
+        "소원 (2013) — So-won 역"
       ]
     },
     {
-      "answer": "정인기",
+      "answer": "송영창",
       "alt": [],
-      "img": "https://image.tmdb.org/t/p/w500/eOsxLjCfPx3jaUGKwXBg9UGkSxB.jpg",
+      "img": "https://image.tmdb.org/t/p/w500/gcidJKlJtyr7mAlI3ffMRxBj0qG.jpg",
       "prompt": "이 배우의 이름은?",
       "difficulty": "hard",
       "info": [
-        "추격자 (2008) — Detective Lee 역"
+        "박쥐 (2009) — Seung-dae 역",
+        "좋은 놈, 나쁜 놈, 이상한 놈 (2008) — Kim Pan-joo 역"
       ]
     },
     {
-      "answer": "김태우",
+      "answer": "김향기",
       "alt": [],
-      "img": "https://image.tmdb.org/t/p/w500/wbuNQxRUdykKZgCiwchZYmPQMmJ.jpg",
+      "img": "https://image.tmdb.org/t/p/w500/fjxmH4T3JAVVNvGkBHVwpqE0JZo.jpg",
       "prompt": "이 배우의 이름은?",
       "difficulty": "hard",
       "info": [
-        "공동경비구역 JSA (2000) — Pvt. Nam Sung-shik 역"
+        "신과함께-죄와 벌 (2017) — Deok-choon 역",
+        "신과함께-인과 연 (2018) — Deok-choon 역"
       ]
     },
     {
-      "answer": "전혜진",
+      "answer": "문성근",
       "alt": [],
-      "img": "https://image.tmdb.org/t/p/w500/7PliJIOzUei41vyE9FaIWvFMNzC.jpg",
+      "img": "https://image.tmdb.org/t/p/w500/wQjOvAFqCItwMw7dxa486KnGgEE.jpg",
       "prompt": "이 배우의 이름은?",
       "difficulty": "hard",
       "info": [
-        "대홍수 (2025) — Lim Hyeon-mo 역",
-        "백두산 (2019) — Jeon Yu-gyeong 역"
+        "버닝 (2018) — Lawyer 역",
+        "기억의 밤 (2017) — Park Seong-dae 역"
       ]
     },
     {
-      "answer": "최귀화",
+      "answer": "원빈",
       "alt": [],
-      "img": "https://image.tmdb.org/t/p/w500/dFtHCxWO9Hm7yH150Iv6U8mzVAt.jpg",
+      "img": "https://image.tmdb.org/t/p/w500/v5lzKZjvNrbgYnr3vw8cKZVNyTA.jpg",
       "prompt": "이 배우의 이름은?",
       "difficulty": "hard",
       "info": [
-        "택시운전사 (2017) — Civvies Leader 역",
-        "범죄도시 (2017) — Jeon Il-man 역"
+        "마더 (2009) — Yoon Do-joon 역",
+        "아저씨 (2010) — Cha Tae-sik 역",
+        "태극기 휘날리며 (2004) — Lee Jin-seok 역"
       ]
     },
     {
@@ -255,106 +241,171 @@
         "추격자 (2008) — Captain 역",
         "김씨 표류기 (2009) — APT Security 역"
       ]
+    },
+    {
+      "answer": "정유미",
+      "alt": [],
+      "img": "https://image.tmdb.org/t/p/w500/pU8iBcZHhuc4kQe6HHZVcommefG.jpg",
+      "prompt": "이 배우의 이름은?",
+      "difficulty": "hard",
+      "info": [
+        "부산행 (2016) — Sung-gyeong 역",
+        "도가니 (2011) — Seo Yoo-jin 역"
+      ]
+    },
+    {
+      "answer": "변희봉",
+      "alt": [],
+      "img": "https://image.tmdb.org/t/p/w500/fV8BtRziGqUsBozd1G6lEwmW2b5.jpg",
+      "prompt": "이 배우의 이름은?",
+      "difficulty": "hard",
+      "info": [
+        "살인의 추억 (2003) — Sergeant Koo Hee-bong 역",
+        "괴물 (2006) — Park Hie-bong 역"
+      ]
     }
   ],
   "singer": [
     {
-      "answer": "아이유",
-      "difficulty": "easy",
-      "alt": [
-        "IU"
-      ],
-      "prompt": "🎵 '밤편지' — \"이 밤 그날의 반딧불을...\"",
-      "lyric": true
-    },
-    {
-      "answer": "싸이",
-      "difficulty": "easy",
-      "alt": [
-        "PSY"
-      ],
-      "prompt": "🎵 '강남스타일' — 말춤 신드롬",
-      "lyric": true
-    },
-    {
-      "answer": "임영웅",
-      "difficulty": "easy",
+      "answer": "SG 워너비",
       "alt": [],
-      "prompt": "🎵 '이제 나만 믿어요' — 미스터트롯 진(眞)",
-      "lyric": true
-    },
-    {
-      "answer": "방탄소년단",
-      "difficulty": "easy",
-      "alt": [
-        "BTS"
-      ],
-      "prompt": "🎵 'Dynamite' — 빌보드 1위 7인조",
-      "lyric": true
-    },
-    {
-      "answer": "윤하",
-      "difficulty": "normal",
-      "alt": [],
-      "prompt": "🎵 '사건의 지평선' — 역주행 신화",
-      "lyric": true
-    },
-    {
-      "answer": "버스커버스커",
-      "difficulty": "normal",
-      "alt": [
-        "버스커 버스커"
-      ],
-      "prompt": "🎵 '벚꽃 엔딩' — 벚꽃연금",
-      "lyric": true
-    },
-    {
-      "answer": "김광석",
-      "difficulty": "normal",
-      "alt": [],
-      "prompt": "🎵 '서른 즈음에' — 영원한 가객",
-      "lyric": true
-    },
-    {
-      "answer": "이무진",
-      "difficulty": "normal",
-      "alt": [],
-      "prompt": "🎵 '신호등' — 싱어게인 출신",
-      "lyric": true
-    },
-    {
-      "answer": "검정치마",
+      "prompt": "🎵 'Must Have Love' — 현재 멜론 차트인 중인 이 곡의 가수는?",
+      "lyric": true,
       "difficulty": "hard",
+      "info": [
+        "'Must Have Love' — 멜론 차트 65위"
+      ]
+    },
+    {
+      "answer": "하츠투하츠",
+      "alt": [
+        "Hearts2Hearts",
+        "Hearts2Hearts (하츠투하츠)"
+      ],
+      "prompt": "🎵 'Lemon Tang' — 현재 멜론 차트인 중인 이 곡의 가수는?",
+      "lyric": true,
+      "difficulty": "hard",
+      "info": [
+        "'Lemon Tang' — 멜론 차트 96위"
+      ]
+    },
+    {
+      "answer": "로이킴",
       "alt": [],
-      "prompt": "🎵 'EVERYTHING' — 조휴일의 1인 밴드",
-      "lyric": true
+      "prompt": "🎵 '내게 사랑이 뭐냐고 물어본다면' — 현재 멜론 차트인 중인 이 곡의 가수는?",
+      "lyric": true,
+      "difficulty": "normal",
+      "info": [
+        "'내게 사랑이 뭐냐고 물어본다면' — 멜론 차트 30위"
+      ]
     },
     {
-      "answer": "델리스파이스",
-      "difficulty": "hard",
+      "answer": "우디",
       "alt": [
-        "델리 스파이스"
+        "Woody",
+        "우디 (Woody)"
       ],
-      "prompt": "🎵 '챠우챠우' — 한국 모던록의 시작점",
-      "lyric": true
+      "prompt": "🎵 '어제보다 슬픈 오늘' — 현재 멜론 차트인 중인 이 곡의 가수는?",
+      "lyric": true,
+      "difficulty": "normal",
+      "info": [
+        "'어제보다 슬픈 오늘' — 멜론 차트 34위"
+      ]
     },
     {
-      "answer": "브로콜리너마저",
-      "difficulty": "hard",
+      "answer": "아이브",
       "alt": [
-        "브로콜리 너마저"
+        "IVE",
+        "IVE (아이브)"
       ],
-      "prompt": "🎵 '앵콜요청금지'",
-      "lyric": true
+      "prompt": "🎵 'Looks Can Kill' — 현재 멜론 차트인 중인 이 곡의 가수는?",
+      "lyric": true,
+      "difficulty": "normal",
+      "info": [
+        "'Looks Can Kill' — 멜론 차트 20위"
+      ]
     },
     {
-      "answer": "넬",
-      "difficulty": "hard",
+      "answer": "아일릿",
       "alt": [
-        "NELL"
+        "ILLIT",
+        "아일릿(ILLIT)"
       ],
-      "prompt": "🎵 '기억을 걷는 시간' — 김종완이 이끄는 밴드",
-      "lyric": true
+      "prompt": "🎵 'It′s Me' — 현재 멜론 차트인 중인 이 곡의 가수는?",
+      "lyric": true,
+      "difficulty": "normal",
+      "info": [
+        "'It′s Me' — 멜론 차트 27위"
+      ]
+    },
+    {
+      "answer": "로제",
+      "alt": [
+        "ROSÉ",
+        "로제 (ROSÉ)"
+      ],
+      "prompt": "🎵 'APT.' — 현재 멜론 차트인 중인 이 곡의 가수는?",
+      "lyric": true,
+      "difficulty": "hard",
+      "info": [
+        "'APT.' — 멜론 차트 98위"
+      ]
+    },
+    {
+      "answer": "투모로우바이투게더",
+      "alt": [],
+      "prompt": "🎵 'Angel Bite' — 현재 멜론 차트인 중인 이 곡의 가수는?",
+      "lyric": true,
+      "difficulty": "hard",
+      "info": [
+        "'Angel Bite' — 멜론 차트 97위"
+      ]
+    },
+    {
+      "answer": "다비치",
+      "alt": [],
+      "prompt": "🎵 '타임캡슐' — 현재 멜론 차트인 중인 이 곡의 가수는?",
+      "lyric": true,
+      "difficulty": "normal",
+      "info": [
+        "'타임캡슐' — 멜론 차트 38위"
+      ]
+    },
+    {
+      "answer": "리센느",
+      "alt": [
+        "RESCENE",
+        "RESCENE (리센느)"
+      ],
+      "prompt": "🎵 'MEME' — 현재 멜론 차트인 중인 이 곡의 가수는?",
+      "lyric": true,
+      "difficulty": "hard",
+      "info": [
+        "'MEME' — 멜론 차트 79위"
+      ]
+    },
+    {
+      "answer": "코드 쿤스트",
+      "alt": [
+        "CODE KUNST",
+        "코드 쿤스트 (CODE KUNST)"
+      ],
+      "prompt": "🎵 'Love is Blind (Feat. Jung Kook of BTS)' — 현재 멜론 차트인 중인 이 곡의 가수는?",
+      "lyric": true,
+      "difficulty": "easy",
+      "info": [
+        "'Love is Blind (Feat. Jung Kook of BTS)' — 멜론 차트 8위"
+      ]
+    },
+    {
+      "answer": "베스티",
+      "alt": [],
+      "prompt": "🎵 '연애의 조건 (Love Options)' — 현재 멜론 차트인 중인 이 곡의 가수는?",
+      "lyric": true,
+      "difficulty": "easy",
+      "info": [
+        "'연애의 조건 (Love Options)' — 멜론 차트 2위"
+      ]
     }
   ],
   "variety": [
@@ -573,48 +624,113 @@
   ],
   "movie": [
     {
-      "answer": "부산행",
+      "answer": "외계+인 2부",
       "alt": [],
-      "img": "https://image.tmdb.org/t/p/w780/oHalVwoJukEunPvpwq7rqRuLkyN.jpg",
-      "prompt": "힌트: 2016년 개봉",
+      "img": "https://image.tmdb.org/t/p/w780/wG2WlIxdYDTdFrHm4WUj6oOjjQS.jpg",
+      "prompt": "힌트: 2024년 개봉",
       "difficulty": "easy",
       "info": [
-        "개봉: 2016년",
+        "개봉: 2024년",
+        "감독: 최동훈",
+        "주연: 류준열, 김태리, 김우빈",
+        "TMDB 평점 6.7 (투표 881개)"
+      ]
+    },
+    {
+      "answer": "괴물",
+      "alt": [],
+      "img": "https://image.tmdb.org/t/p/w780/zFFu8iuZJSPQTufWSUNRNrzslOd.jpg",
+      "prompt": "힌트: 2006년 개봉",
+      "difficulty": "easy",
+      "info": [
+        "개봉: 2006년",
+        "감독: 봉준호",
+        "주연: 송강호, 변희봉, 박해일",
+        "TMDB 평점 7.0 (투표 3,358개)"
+      ]
+    },
+    {
+      "answer": "군체",
+      "alt": [],
+      "img": "https://image.tmdb.org/t/p/w780/iGViga8sDCET1S6GfwOlAbuhSGQ.jpg",
+      "prompt": "힌트: 2026년 개봉",
+      "difficulty": "easy",
+      "info": [
+        "개봉: 2026년",
         "감독: 연상호",
-        "주연: 공유, 김수안, 정유미",
-        "TMDB 평점 7.7 (투표 9,047개)"
+        "주연: 전지현, 구교환, 지창욱",
+        "TMDB 평점 8.1 (투표 1,739개)"
       ]
     },
     {
-      "answer": "아가씨",
+      "answer": "박쥐",
       "alt": [],
-      "img": "https://image.tmdb.org/t/p/w780/9o9ci7ZH9chSy8B7YXCBYih8Kkd.jpg",
-      "prompt": "힌트: 2016년 개봉",
+      "img": "https://image.tmdb.org/t/p/w780/cwCUVXtg4RiPpDsqskUWHb3R4LN.jpg",
+      "prompt": "힌트: 2009년 개봉",
       "difficulty": "easy",
       "info": [
-        "개봉: 2016년",
+        "개봉: 2009년",
         "감독: 박찬욱",
-        "주연: 김민희, 김태리, 하정우",
-        "TMDB 평점 8.2 (투표 4,669개)"
+        "주연: 송강호, 김옥빈, 김해숙",
+        "TMDB 평점 7.1 (투표 1,175개)"
       ]
     },
     {
-      "answer": "아저씨",
+      "answer": "기억의 밤",
       "alt": [],
-      "img": "https://image.tmdb.org/t/p/w780/8ZNwaC77ytOLSIamcBPnVqdZbmw.jpg",
-      "prompt": "힌트: 2010년 개봉",
+      "img": "https://image.tmdb.org/t/p/w780/5i6opA0ed7wS0AfixcLI12YeSnt.jpg",
+      "prompt": "힌트: 2017년 개봉",
       "difficulty": "easy",
       "info": [
-        "개봉: 2010년",
-        "감독: 이정범",
-        "주연: 원빈, 김새론, 김태훈",
-        "TMDB 평점 7.7 (투표 1,613개)"
+        "개봉: 2017년",
+        "감독: 장항준",
+        "주연: 강하늘, 김무열, 문성근",
+        "TMDB 평점 7.9 (투표 1,460개)"
+      ]
+    },
+    {
+      "answer": "신과함께-죄와 벌",
+      "alt": [],
+      "img": "https://image.tmdb.org/t/p/w780/itVwZi8ury2tQdV1Zc5QsWaz5Um.jpg",
+      "prompt": "힌트: 2017년 개봉",
+      "difficulty": "easy",
+      "info": [
+        "개봉: 2017년",
+        "감독: 김용화",
+        "주연: 하정우, 차태현, 주지훈",
+        "TMDB 평점 8.1 (투표 1,302개)"
+      ]
+    },
+    {
+      "answer": "소원",
+      "alt": [],
+      "img": "https://image.tmdb.org/t/p/w780/3sjWWhySZ0w37ezrzcUqF8bqOXp.jpg",
+      "prompt": "힌트: 2013년 개봉",
+      "difficulty": "easy",
+      "info": [
+        "개봉: 2013년",
+        "감독: 이준익",
+        "주연: 설경구, 엄지원, 이레",
+        "TMDB 평점 8.4 (투표 941개)"
+      ]
+    },
+    {
+      "answer": "태극기 휘날리며",
+      "alt": [],
+      "img": "https://image.tmdb.org/t/p/w780/zrDsUNHLxN0Cu5WQSMWlW8Qcxil.jpg",
+      "prompt": "힌트: 2004년 개봉",
+      "difficulty": "easy",
+      "info": [
+        "개봉: 2004년",
+        "감독: 강제규",
+        "주연: 장동건, 원빈, 이은주",
+        "TMDB 평점 8.0 (투표 821개)"
       ]
     },
     {
       "answer": "빈집",
       "alt": [],
-      "img": "https://image.tmdb.org/t/p/w780/51lW6UjNGGwsg6VI29Ayk66MYD.jpg",
+      "img": "https://image.tmdb.org/t/p/w780/nqY8yuxLU4K9cSCQpsW4PGyotlN.jpg",
       "prompt": "힌트: 2004년 개봉",
       "difficulty": "easy",
       "info": [
@@ -625,74 +741,100 @@
       ]
     },
     {
-      "answer": "복수는 나의 것",
+      "answer": "피에타",
       "alt": [],
-      "img": "https://image.tmdb.org/t/p/w780/qS0JGQ6VCfhwVsCJxsGu8qXupKw.jpg",
-      "prompt": "힌트: 2002년 개봉",
-      "difficulty": "easy",
+      "img": "https://image.tmdb.org/t/p/w780/5qohvEou5x47hQAKYPCXhl7eDKg.jpg",
+      "prompt": "힌트: 2012년 개봉",
+      "difficulty": "normal",
       "info": [
-        "개봉: 2002년",
-        "감독: 박찬욱",
-        "주연: 송강호, 신하균, 배두나",
-        "TMDB 평점 7.5 (투표 1,845개)"
+        "개봉: 2012년",
+        "감독: 김기덕",
+        "주연: 조민수, 이정진, 우기홍",
+        "TMDB 평점 7.0 (투표 450개)"
       ]
     },
     {
-      "answer": "올드보이",
+      "answer": "비상선언",
       "alt": [],
-      "img": "https://image.tmdb.org/t/p/w780/sdwjQEM869JFwMytTmvr6ggvaUl.jpg",
-      "prompt": "힌트: 2003년 개봉",
-      "difficulty": "easy",
+      "img": "https://image.tmdb.org/t/p/w780/lbsplrfsF8i5leCDtKKJZAczoiK.jpg",
+      "prompt": "힌트: 2022년 개봉",
+      "difficulty": "normal",
       "info": [
-        "개봉: 2003년",
-        "감독: 박찬욱",
-        "주연: 최민식, 유지태, 강혜정",
-        "TMDB 평점 8.2 (투표 10,564개)"
+        "개봉: 2022년",
+        "감독: 한재림",
+        "주연: 송강호, 이병헌, 전도연",
+        "TMDB 평점 7.4 (투표 471개)"
       ]
     },
     {
-      "answer": "도가니",
+      "answer": "킹덤: 아신전",
       "alt": [],
-      "img": "https://image.tmdb.org/t/p/w780/e5MvOQIIouSgQcBHCMNA6Rsbwnd.jpg",
-      "prompt": "힌트: 2011년 개봉",
-      "difficulty": "easy",
+      "img": "https://image.tmdb.org/t/p/w780/dQF9HbNvMTjiovdjVp3aETRcHrB.jpg",
+      "prompt": "힌트: 2021년 개봉",
+      "difficulty": "normal",
       "info": [
-        "개봉: 2011년",
-        "감독: 황동혁",
-        "주연: 공유, 정유미, 김현수",
-        "TMDB 평점 8.2 (투표 846개)"
+        "개봉: 2021년",
+        "감독: 김성훈",
+        "주연: 전지현, 박병은, 김시아",
+        "TMDB 평점 7.1 (투표 671개)"
       ]
     },
     {
-      "answer": "기생충",
+      "answer": "미드나이트",
       "alt": [],
-      "img": "https://image.tmdb.org/t/p/w780/TU9NIjwzjoKPwQHoHshkFcQUCG.jpg",
-      "prompt": "힌트: 2019년 개봉",
-      "difficulty": "easy",
+      "img": "https://image.tmdb.org/t/p/w780/7RAozAn0WR9A08DYfAl56fCT3V5.jpg",
+      "prompt": "힌트: 2021년 개봉",
+      "difficulty": "normal",
       "info": [
-        "개봉: 2019년",
-        "감독: 봉준호",
-        "주연: 송강호, 이선균, 조여정",
-        "TMDB 평점 8.5 (투표 21,994개)"
+        "개봉: 2021년",
+        "감독: 권오승",
+        "주연: 진기주, 위하준, 박훈",
+        "TMDB 평점 7.1 (투표 342개)"
       ]
     },
     {
-      "answer": "추격자",
+      "answer": "콘크리트 유토피아",
       "alt": [],
-      "img": "https://image.tmdb.org/t/p/w780/urBBFQrrVxy7T8uytrn7dOoHqZn.jpg",
-      "prompt": "힌트: 2008년 개봉",
-      "difficulty": "easy",
+      "img": "https://image.tmdb.org/t/p/w780/g8kCHQzfogy1t1dE9nPBtiFkz64.jpg",
+      "prompt": "힌트: 2023년 개봉",
+      "difficulty": "normal",
       "info": [
-        "개봉: 2008년",
-        "감독: 나홍진",
-        "주연: 김윤석, 하정우, 서영희",
-        "TMDB 평점 7.8 (투표 1,715개)"
+        "개봉: 2023년",
+        "감독: 엄태화",
+        "주연: 이병헌, 박서준, 박보영",
+        "TMDB 평점 6.8 (투표 337개)"
+      ]
+    },
+    {
+      "answer": "범죄도시",
+      "alt": [],
+      "img": "https://image.tmdb.org/t/p/w780/1s3qblsLOOJFIcBPGRAa3VeOkWz.jpg",
+      "prompt": "힌트: 2017년 개봉",
+      "difficulty": "normal",
+      "info": [
+        "개봉: 2017년",
+        "감독: 강윤성",
+        "주연: 마동석, 윤계상, 조재윤",
+        "TMDB 평점 7.6 (투표 598개)"
+      ]
+    },
+    {
+      "answer": "마녀 2",
+      "alt": [],
+      "img": "https://image.tmdb.org/t/p/w780/8ZIPhOZLzQJ7udEJjwQs6Ukq1uN.jpg",
+      "prompt": "힌트: 2022년 개봉",
+      "difficulty": "normal",
+      "info": [
+        "개봉: 2022년",
+        "감독: 박훈정",
+        "주연: 신시아, 박은빈, 서은수",
+        "TMDB 평점 7.5 (투표 501개)"
       ]
     },
     {
       "answer": "미녀는 괴로워",
       "alt": [],
-      "img": "https://image.tmdb.org/t/p/w780/j9SW48pEJpbBJoeLN45QdmN2ZNV.jpg",
+      "img": "https://image.tmdb.org/t/p/w780/74OwsgKNeTRNe3nYBIoEZtcA5Uz.jpg",
       "prompt": "힌트: 2006년 개봉",
       "difficulty": "normal",
       "info": [
@@ -703,48 +845,9 @@
       ]
     },
     {
-      "answer": "브로커",
-      "alt": [],
-      "img": "https://image.tmdb.org/t/p/w780/5iaAUyaAhAYbNmpuVzyhGM0RJOy.jpg",
-      "prompt": "힌트: 2022년 개봉",
-      "difficulty": "normal",
-      "info": [
-        "개봉: 2022년",
-        "감독: 고레에다 히로카즈",
-        "주연: 송강호, 강동원, 배두나",
-        "TMDB 평점 7.2 (투표 591개)"
-      ]
-    },
-    {
-      "answer": "하녀",
-      "alt": [],
-      "img": "https://image.tmdb.org/t/p/w780/eFMXI00dI7By89jeeAawfljnv5G.jpg",
-      "prompt": "힌트: 2010년 개봉",
-      "difficulty": "normal",
-      "info": [
-        "개봉: 2010년",
-        "감독: 임상수",
-        "주연: 전도연, 이정재, 서우",
-        "TMDB 평점 6.3 (투표 411개)"
-      ]
-    },
-    {
-      "answer": "타워",
-      "alt": [],
-      "img": "https://image.tmdb.org/t/p/w780/zPGtGeUy8xjQOWkab9Y297oBudI.jpg",
-      "prompt": "힌트: 2012년 개봉",
-      "difficulty": "normal",
-      "info": [
-        "개봉: 2012년",
-        "감독: 김지훈",
-        "주연: 설경구, 손예진, 김상경",
-        "TMDB 평점 7.0 (투표 335개)"
-      ]
-    },
-    {
       "answer": "해운대",
       "alt": [],
-      "img": "https://image.tmdb.org/t/p/w780/hTHhhaMtn60Gw7L6SXRiDwtIZT1.jpg",
+      "img": "https://image.tmdb.org/t/p/w780/pMgVSiUBe5tGFlVf0wVJQeelOhL.jpg",
       "prompt": "힌트: 2009년 개봉",
       "difficulty": "normal",
       "info": [
@@ -755,172 +858,120 @@
       ]
     },
     {
-      "answer": "감시자들",
+      "answer": "창궐",
       "alt": [],
-      "img": "https://image.tmdb.org/t/p/w780/aH4ZCM94FeWO0GSBLPYxnjkIuUP.jpg",
-      "prompt": "힌트: 2013년 개봉",
-      "difficulty": "normal",
-      "info": [
-        "개봉: 2013년",
-        "감독: 김병서",
-        "주연: 설경구, 정우성, 한효주",
-        "TMDB 평점 7.5 (투표 393개)"
-      ]
-    },
-    {
-      "answer": "쓰리, 몬스터",
-      "alt": [],
-      "img": "https://image.tmdb.org/t/p/w780/lJ5lUT0yccP3ejklErN0HqlGMwv.jpg",
-      "prompt": "힌트: 2004년 개봉",
-      "difficulty": "normal",
-      "info": [
-        "개봉: 2004년",
-        "감독: 프룻 첸",
-        "주연: 하세가와 쿄코, 와타베 아츠로, Mai Suzuki",
-        "TMDB 평점 6.8 (투표 449개)"
-      ]
-    },
-    {
-      "answer": "내가 살인범이다",
-      "alt": [],
-      "img": "https://image.tmdb.org/t/p/w780/4r2AX5XYFPRx9gKBL1TOvIR4GqY.jpg",
-      "prompt": "힌트: 2012년 개봉",
-      "difficulty": "normal",
-      "info": [
-        "개봉: 2012년",
-        "감독: 정병길",
-        "주연: 정재영, 박시후, 정해균",
-        "TMDB 평점 7.1 (투표 352개)"
-      ]
-    },
-    {
-      "answer": "리턴 투 서울",
-      "alt": [],
-      "img": "https://image.tmdb.org/t/p/w780/9qsjYXKZLrVnpy0DGkRXWxgqkCc.jpg",
-      "prompt": "힌트: 2022년 개봉",
-      "difficulty": "normal",
-      "info": [
-        "개봉: 2022년",
-        "감독: Davy Chou",
-        "주연: 박지민, 오광록, Guka Han",
-        "TMDB 평점 6.2 (투표 502개)"
-      ]
-    },
-    {
-      "answer": "범죄도시 4",
-      "alt": [],
-      "img": "https://image.tmdb.org/t/p/w780/gn2p48VMKOP4TzEKrhY2EU3E47P.jpg",
-      "prompt": "힌트: 2024년 개봉",
-      "difficulty": "hard",
-      "info": [
-        "개봉: 2024년",
-        "감독: 허명행",
-        "주연: 마동석, 김무열, 박지환",
-        "TMDB 평점 7.2 (투표 290개)"
-      ]
-    },
-    {
-      "answer": "시간",
-      "alt": [],
-      "img": "https://image.tmdb.org/t/p/w780/tUAv6eN7VdimixKGNbLLKLXbej1.jpg",
-      "prompt": "힌트: 2006년 개봉",
-      "difficulty": "hard",
-      "info": [
-        "개봉: 2006년",
-        "감독: 김기덕",
-        "주연: 성현아, 하정우, 박지연",
-        "TMDB 평점 6.9 (투표 270개)"
-      ]
-    },
-    {
-      "answer": "모럴센스",
-      "alt": [],
-      "img": "https://image.tmdb.org/t/p/w780/cAjVF07UMOE6m0VcW4pxIlP3YlA.jpg",
-      "prompt": "힌트: 2022년 개봉",
-      "difficulty": "hard",
-      "info": [
-        "개봉: 2022년",
-        "감독: 박현진",
-        "주연: 서현, 이준영, 이엘",
-        "TMDB 평점 6.7 (투표 334개)"
-      ]
-    },
-    {
-      "answer": "검객",
-      "alt": [],
-      "img": "https://image.tmdb.org/t/p/w780/2QO1w89Pzg9jD7wrsIpfqvGleYw.jpg",
-      "prompt": "힌트: 2020년 개봉",
-      "difficulty": "hard",
-      "info": [
-        "개봉: 2020년",
-        "감독: Choi Jae-hoon",
-        "주연: 장혁, 김현수, 조 타슬림",
-        "TMDB 평점 7.5 (투표 311개)"
-      ]
-    },
-    {
-      "answer": "사바하",
-      "alt": [],
-      "img": "https://image.tmdb.org/t/p/w780/zPWuLdhabEYJHDHYlVPWjfLNQuH.jpg",
-      "prompt": "힌트: 2019년 개봉",
-      "difficulty": "hard",
-      "info": [
-        "개봉: 2019년",
-        "감독: 장재현",
-        "주연: 이정재, 박정민, 이재인",
-        "TMDB 평점 6.7 (투표 234개)"
-      ]
-    },
-    {
-      "answer": "낙원의 밤",
-      "alt": [],
-      "img": "https://image.tmdb.org/t/p/w780/AkFHToGWuQR4fZ7VdPU8OdNVlIJ.jpg",
-      "prompt": "힌트: 2020년 개봉",
-      "difficulty": "hard",
-      "info": [
-        "개봉: 2020년",
-        "감독: 박훈정",
-        "주연: 엄태구, 전여빈, 차승원",
-        "TMDB 평점 6.9 (투표 328개)"
-      ]
-    },
-    {
-      "answer": "루시드 드림",
-      "alt": [],
-      "img": "https://image.tmdb.org/t/p/w780/vq6rz5DsDZWmXLpgifrj1I3X4Nt.jpg",
-      "prompt": "힌트: 2017년 개봉",
-      "difficulty": "hard",
-      "info": [
-        "개봉: 2017년",
-        "감독: Kim Joon-Sung",
-        "주연: 고수, 설경구, 박유천",
-        "TMDB 평점 6.4 (투표 242개)"
-      ]
-    },
-    {
-      "answer": "브이아이피",
-      "alt": [],
-      "img": "https://image.tmdb.org/t/p/w780/nx0SKrYEQLvrvFQI9OZ0nJeiVUM.jpg",
-      "prompt": "힌트: 2017년 개봉",
-      "difficulty": "hard",
-      "info": [
-        "개봉: 2017년",
-        "감독: 박훈정",
-        "주연: 김명민, 장동건, 박희순",
-        "TMDB 평점 7.7 (투표 241개)"
-      ]
-    },
-    {
-      "answer": "성난황소",
-      "alt": [],
-      "img": "https://image.tmdb.org/t/p/w780/32R3uGED3wMazFM0d3PCETEmucq.jpg",
+      "img": "https://image.tmdb.org/t/p/w780/dV9Edgnzy5CmUiyZJHpyt4y34pW.jpg",
       "prompt": "힌트: 2018년 개봉",
       "difficulty": "hard",
       "info": [
         "개봉: 2018년",
-        "감독: Kim Min-ho",
-        "주연: 마동석, 송지효, 김성오",
-        "TMDB 평점 7.8 (투표 296개)"
+        "감독: 김성훈",
+        "주연: 현빈, 장동건, 조우진",
+        "TMDB 평점 6.8 (투표 249개)"
+      ]
+    },
+    {
+      "answer": "용서는 없다",
+      "alt": [],
+      "img": "https://image.tmdb.org/t/p/w780/ymhdNo0zSGvwJLzC2crG4zA6uEN.jpg",
+      "prompt": "힌트: 2010년 개봉",
+      "difficulty": "hard",
+      "info": [
+        "개봉: 2010년",
+        "감독: Kim Hyoung-jun",
+        "주연: 설경구, 류승범, 한혜진",
+        "TMDB 평점 7.4 (투표 234개)"
+      ]
+    },
+    {
+      "answer": "특송",
+      "alt": [],
+      "img": "https://image.tmdb.org/t/p/w780/e2rPSd0yZGwAQzZYEcI21hDMy0C.jpg",
+      "prompt": "힌트: 2022년 개봉",
+      "difficulty": "hard",
+      "info": [
+        "개봉: 2022년",
+        "감독: 박대민",
+        "주연: 박소담, 김의성, 송새벽",
+        "TMDB 평점 7.0 (투표 238개)"
+      ]
+    },
+    {
+      "answer": "뷰티 인사이드",
+      "alt": [],
+      "img": "https://image.tmdb.org/t/p/w780/hMtxCEJjSD8NNK8J8qawe41iQ00.jpg",
+      "prompt": "힌트: 2015년 개봉",
+      "difficulty": "hard",
+      "info": [
+        "개봉: 2015년",
+        "감독: 백종열",
+        "주연: 한효주, 김대명, 도지한",
+        "TMDB 평점 7.6 (투표 299개)"
+      ]
+    },
+    {
+      "answer": "오아시스",
+      "alt": [],
+      "img": "https://image.tmdb.org/t/p/w780/zUnF9O3Wy8XVtz9GXgouA4k8Gu2.jpg",
+      "prompt": "힌트: 2002년 개봉",
+      "difficulty": "hard",
+      "info": [
+        "개봉: 2002년",
+        "감독: 이창동",
+        "주연: 설경구, 문소리, 안내상",
+        "TMDB 평점 7.7 (투표 310개)"
+      ]
+    },
+    {
+      "answer": "고백의 역사",
+      "alt": [],
+      "img": "https://image.tmdb.org/t/p/w780/bS3RJmlkopcEMi07v6SbGOUplEO.jpg",
+      "prompt": "힌트: 2025년 개봉",
+      "difficulty": "hard",
+      "info": [
+        "개봉: 2025년",
+        "감독: 남궁선",
+        "주연: 신은수, 공명, 차우민",
+        "TMDB 평점 8.3 (투표 248개)"
+      ]
+    },
+    {
+      "answer": "최종병기 활",
+      "alt": [],
+      "img": "https://image.tmdb.org/t/p/w780/r5aGfc96qGxIQGP1ijvB3cvpYQq.jpg",
+      "prompt": "힌트: 2011년 개봉",
+      "difficulty": "hard",
+      "info": [
+        "개봉: 2011년",
+        "감독: 김한민",
+        "주연: 박해일, 문채원, 김무열",
+        "TMDB 평점 7.2 (투표 307개)"
+      ]
+    },
+    {
+      "answer": "변호인",
+      "alt": [],
+      "img": "https://image.tmdb.org/t/p/w780/uKXsGI4BKqEEnkRMSQc4p3wqmCp.jpg",
+      "prompt": "힌트: 2013년 개봉",
+      "difficulty": "hard",
+      "info": [
+        "개봉: 2013년",
+        "감독: 양우석",
+        "주연: 송강호, 김영애, 오달수",
+        "TMDB 평점 7.8 (투표 241개)"
+      ]
+    },
+    {
+      "answer": "해적: 도깨비 깃발",
+      "alt": [],
+      "img": "https://image.tmdb.org/t/p/w780/dK3fwfKihBQymKPEOjaemh3iG0d.jpg",
+      "prompt": "힌트: 2022년 개봉",
+      "difficulty": "hard",
+      "info": [
+        "개봉: 2022년",
+        "감독: 김정훈",
+        "주연: 강하늘, 한효주, 이광수",
+        "TMDB 평점 6.5 (투표 234개)"
       ]
     }
   ],
